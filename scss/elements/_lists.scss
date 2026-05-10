@@ -1,0 +1,35 @@
+ul, ol {
+  
+}
+
+ul ul,
+ul ol,
+ol ol,
+ol ul {
+
+}
+
+ul ul,
+ol ul {
+
+}
+
+ul {
+  li {
+    &::marker {
+        color: $color-primary;
+    }
+  }
+}
+
+ol {
+    li {
+        &::marker {
+            color: $color-primary;
+        }
+    }
+}
+
+li {
+
+}

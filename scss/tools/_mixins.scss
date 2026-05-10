@@ -1,0 +1,29 @@
+// =============================
+// Clearfix (для float-контейнеров)
+// =============================
+@mixin clearfix {
+    &::after {
+      content: "";
+      display: table;
+      clear: both;
+    }
+  }
+
+// =============================
+// Центровка flexbox'ом
+// =============================
+// Быстрая центровка по вертикали и горизонтали
+@mixin flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+// =============================
+// Текст с обрезкой (…) в одну строку
+// =============================
+@mixin text-truncate {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }

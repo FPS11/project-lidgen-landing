@@ -1,0 +1,31 @@
+// ПРОДОЛЖЕНИЕ RESET (РУЧНОЕ)
+html {
+    box-sizing: border-box;
+}
+
+*, *:before, *:after {
+    box-sizing: inherit; // Наследование box-sizing
+  }
+
+/* Сброс базовых стилей для форм */
+button,
+input,
+select,
+textarea {
+  margin: 0;
+  padding: 0;
+  border: none;
+  outline: none;
+  background: none;
+  font: inherit; /* Наследуем шрифт */
+  color: inherit;
+  box-shadow: none;
+  appearance: none; /* Убирает стили браузера */
+}
+
+/* Сбрасываем радиус и фон у кнопок */
+button {
+    background: none;
+    border: none;
+    cursor: pointer;
+  }

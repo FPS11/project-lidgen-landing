@@ -1,0 +1,16 @@
+body {
+  font-family: $font-primary; // основной шрифт
+  font-size: $text-body-font-size-desktop; // базовый размер текста
+  line-height: $text-body-line-height-desktop; // базовый line-height
+  color: $color-text-primary; // основной цвет текста
+  background-color: $color-background; // фон страницы
+
+  @media (max-width:$breakpoint-mobile) {
+    font-size: $text-body-font-size-mobile;
+    line-height: $text-body-line-height-mobile;
+  }
+}
+
+:focus-visible {
+
+}

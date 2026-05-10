@@ -1,0 +1,9 @@
+a {
+    color: $color-primary;           // цвет ссылки
+    &:hover {
+      color: $color-primary-hover;
+    }
+    &:visited {
+      color: $color-primary-hover;
+    }
+}
