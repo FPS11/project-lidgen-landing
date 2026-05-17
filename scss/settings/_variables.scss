@@ -1,9 +1,50 @@
+// =============================================
+// VARIABLES — Общие переменные проекта
+// =============================================
+
 // =============================
-// Контейнеры
+// Layout & Grid
 // =============================
-$container-width: ;
-$container-padding-desktop: ;
-$container-padding-mobile: ;
+$container-max-width: 1280px;
+$container-padding-desktop: 40px;
+$container-padding-mobile: 24px;
+$section-padding-vertical-desktop: 80px;
+$section-padding-vertical-mobile: 56px;
+
+// =============================
+// Border Radius
+// =============================
+$border-radius-small: 8px;      // кнопки, инпуты, мелкие элементы
+$border-radius-medium: 16px;    // карточки, попапы, большинство блоков
+$border-radius-large: 24px;     // большие карточки, отдельные элементы
+
+// =============================
+// Box Shadows
+// =============================
+$shadow-soft: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+$shadow-medium: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1); // основной для карточек
+$shadow-strong: 0 20px 25px -5px rgb(0 0 0 / 0.1); // для попапов и модалок
+
+// =============================
+// Transitions
+// =============================
+$transition-base: all 0.25s ease-in-out;
+$transition-fast: all 0.15s ease-in-out;
+$transition-slow: all 0.4s ease-in-out;
+
+// =============================
+// Form Elements
+// =============================
+$button-height: 52px;
+$input-min-height: 52px;
+
+// =============================
+// Z-index
+// =============================
+$z-index-dropdown: 100;
+$z-index-sticky: 200;
+$z-index-modal: 1000;
+$z-index-toast: 1100;
 
 // =============================
 // Брейкпоинты
@@ -14,3 +55,10 @@ $container-padding-mobile: ;
 $breakpoint-mobile: 768px;  // мобильная верстка
 // $breakpoint-sm: 576px;  // большие телефоны
 // $breakpoint-xs: 320px;  // самые маленькие телефоны
+
+// =============================
+// Дополнительные полезные переменные
+// =============================
+$grid-gap: ;
+$grid-gap-small: ;
+$max-content-width: 1280px;
