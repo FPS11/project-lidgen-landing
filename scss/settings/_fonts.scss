@@ -1,19 +1,28 @@
 // ПОДКЛЮЧЕНИЕ ШРИФТОВ
 /* Обычное начертание (normal) */
-
+@font-face {
+    font-family: 'Inter';
+    src: url('../fonts/InterVariable.woff2') format('woff2-variations');
+    font-weight: 100 900;           // покрывает все веса от Thin до Black
+    font-style: normal;
+    font-display: swap;
+}
 
 /* Курсивное начертание (italic) */
-
-
-
-
+@font-face {
+    font-family: 'Inter';
+    src: url('../fonts/InterVariable-Italic.woff2') format('woff2-variations'); // если скачаешь italic-версию
+    font-weight: 100 900;
+    font-style: italic;
+    font-display: swap;
+}
 
 // =============================
 // Базовые шрифты
 // =============================
-$font-primary: 'Inter', system-ui, sans-serif;      // текст
-$font-secondary: 'Inter', system-ui, sans-serif;    // заголовки
-$font-tertiary: 'Inter', system-ui, sans-serif;     //дополнительшный шрифт
+$font-primary: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;      // текст
+$font-secondary: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;    // заголовки
+$font-tertiary: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;     //дополнительшный шрифт
 
 // =============================
 // Размеры шрифта (desktop / mobile)
