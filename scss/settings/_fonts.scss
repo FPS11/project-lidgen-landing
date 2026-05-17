@@ -11,9 +11,9 @@
 // =============================
 // Базовые шрифты
 // =============================
-$font-primary: ;      // текст
-$font-secondary: ;    // заголовки
-$font-tertiary: ;     //дополнительшный шрифт
+$font-primary: 'Inter', system-ui, sans-serif;      // текст
+$font-secondary: 'Inter', system-ui, sans-serif;    // заголовки
+$font-tertiary: 'Inter', system-ui, sans-serif;     //дополнительшный шрифт
 
 // =============================
 // Размеры шрифта (desktop / mobile)
@@ -22,72 +22,94 @@ $font-tertiary: ;     //дополнительшный шрифт
 
 
 // H1
-$h1-size-desktop: ;
-$h1-size-mobile: ;
-$h1-line-height-desktop: ;
-$h1-line-height-mobile: ;
-$h1-letter-spacing-desktop: ;
-$h1-letter-spacing-mobile: ;
+$h1-size-desktop: 68px;
+$h1-size-mobile: 42px;
+$h1-line-height-desktop: 1.15;
+$h1-line-height-mobile: 1.15;
+$h1-letter-spacing-desktop: -0.02em;
+$h1-letter-spacing-mobile: -0.02em;
+$h1-font-weight: 700;
 
 // H2
-$h2-size-desktop: ;
-$h2-size-mobile: ;
-$h2-line-height-desktop: ;
-$h2-line-height-mobile: ;
-$h2-letter-spacing-desktop: ;
-$h2-letter-spacing-mobile: ;
+$h2-size-desktop: 42px;
+$h2-size-mobile: 32px;
+$h2-line-height-desktop: 1.15;
+$h2-line-height-mobile: 1.15;
+$h2-letter-spacing-desktop: -0.02em;
+$h2-letter-spacing-mobile: -0.02em;
+$h2-font-weight: 700;
 
 // H3
-$h3-size-desktop: ;
-$h3-size-mobile: ;
-$h3-line-height-desktop: ;
-$h3-line-height-mobile: ;
-$h3-letter-spacing-desktop: ;
-$h3-letter-spacing-mobile: ;
+$h3-size-desktop: 32px;
+$h3-size-mobile: 26px;
+$h3-line-height-desktop: 1.15;
+$h3-line-height-mobile: 1.15;
+$h3-letter-spacing-desktop: 0;
+$h3-letter-spacing-mobile: 0;
+$h3-font-weight: 600;
 
 // H4
-$h4-size-desktop: ;
-$h4-size-mobile: ;
-$h4-line-height-desktop: ;
-$h4-line-height-mobile: ;
-$h4-letter-spacing-desktop: ;
-$h4-letter-spacing-mobile: ;
+$h4-size-desktop: 24px;
+$h4-size-mobile: 22px;
+$h4-line-height-desktop: 1.15;
+$h4-line-height-mobile: 1.15;
+$h4-letter-spacing-desktop: 0;
+$h4-letter-spacing-mobile: 0;
+$h4-font-weight: 600;
 
 // H5
-$h5-size-desktop: ;
-$h5-size-mobile: ;
-$h5-line-height-desktop: ;
-$h5-line-height-mobile: ;
-$h5-letter-spacing-desktop: ;
-$h5-letter-spacing-mobile: ;
+$h5-size-desktop: 20px;
+$h5-size-mobile: 18px;
+$h5-line-height-desktop: 1.15;
+$h5-line-height-mobile: 1.15;
+$h5-letter-spacing-desktop: 0;
+$h5-letter-spacing-mobile: 0;
+$h5-font-weight: 500;
 
 // H6
-$h6-size-desktop: ;
-$h6-size-mobile: ;
-$h6-line-height-desktop: ;
-$h6-line-height-mobile: ;
-$h6-letter-spacing-desktop: ;
-$h6-letter-spacing-mobile: ;
+$h6-size-desktop: 18px;
+$h6-size-mobile: 17px;
+$h6-line-height-desktop: 1.15;
+$h6-line-height-mobile: 1.15;
+$h6-letter-spacing-desktop: 0;
+$h6-letter-spacing-mobile: 0;
+$h6-font-weight: 500;
 
 
 
 
 // Текст (paragraph)
-$text-body-font-size-desktop: ;
-$text-body-font-size-mobile: ;
-$text-body-line-height-desktop: ;
-$text-body-line-height-mobile: ;
-$text-body-letter-spacing-desktop: ;
-$text-body-letter-spacing-mobile: ;
+$text-body-font-size-desktop: 16px;
+$text-body-font-size-mobile: 16px;
+$text-body-line-height-desktop: 1.65;
+$text-body-line-height-mobile: 1.65;
+$text-body-letter-spacing-desktop: 0;
+$text-body-letter-spacing-mobile: 0;
+$text-body-font-weight: 400;
+
+// Крупный текст
+$text-large-font-size-desktop: 18px;
+$text-large-font-size-mobile: 18px;
+$text-large-line-height-desktop: 1.60;
+$text-large-line-height-mobile: 1.60;
+$text-large-font-weight: 500;
 
 // Мелкий / второстепенный текст
-$text-small-font-size-desktop: ;
-$text-small-font-size-mobile: ;
-$text-small-line-height-desktop: ;
-$text-small-line-height-mobile: ;
+$text-small-font-size-desktop: 14px;
+$text-small-font-size-mobile: 14px;
+$text-small-line-height-desktop: 1.65;
+$text-small-line-height-mobile: 1.65;
+$text-small-font-weight: 400;
 
 // Ещё мельче (подписи, копирайт, meta, breadcrumbs и т.п.)
-$text-tiny-font-size-desktop: ;
-$text-tiny-font-size-mobile: ;
-$text-tiny-line-height-desktop: ;
-$text-tiny-line-height-mobile: ;
+$text-tiny-font-size-desktop: 13px;
+$text-tiny-font-size-mobile: 13px;
+$text-tiny-line-height-desktop: 1.65;
+$text-tiny-line-height-mobile: 1.65;
+$text-tiny-font-weight: 400;
+
+// Кнопки
+$text-button-font-size: 16px;
+$text-button-font-weight: 600;
+$text-button-line-height: 1.65;
+$text-button-letter-spacing: 0;
