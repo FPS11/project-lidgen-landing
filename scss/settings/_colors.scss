@@ -1,55 +1,40 @@
-$bg-main: ; 
-$bg-section: ;
-$border: ;
-$text-main: ;
-$text-secondary: ;
-$text-muted: ; 
-$accent: ;  
-$accent-hover: ;
-$accent-soft: ;
+// =============================================
+// COLORS — Цветовая палитра проекта
+// =============================================
 
+// Основные цвета фона
+$color-background: #FFFFFF;           // Основной фон сайта
+$color-surface: #F8FAFC;              // Фон секций
+$color-surface-elevated: #FFFFFF;     // Фон карточек, модалок и приподнятых блоков
 
+// Границы и разделители
+$color-border: #E5E7EB;
+$color-divider: #E5E7EB;
 
+// Текст
+$color-text-primary: #111827;         // Основной текст (заголовки, важный контент)
+$color-text-secondary: #374151;
+$color-text-muted: #6B7280;
+$color-text-inverse: #FFFFFF;         // Текст на тёмном и акцентном фоне
 
+// Основные акценты
+$color-primary: #002366;
+$color-primary-hover: #001A4D;
+$color-primary-active: #001233;
+$color-primary-disabled: #9CA3AF;
 
+$color-secondary: #FF6200;
+$color-secondary-hover: #E05A00;
+$color-secondary-active: #D14F00;
+$color-secondary-disabled: #F4A57F;
 
+// Состояния
+$color-success: #10B981;
+$color-error: #EF4444;
+$color-warning: #F59E0B;
+$color-info: #3B82F6;
 
-// Backgrounds
-$color-background: ;
-$color-surface: ;              // секции
-$color-surface-elevated: ;     // поднятые секции
-
-// Borders & Dividers
-$color-border: ;
-$color-divider: ;
-
-// Text
-$color-text-primary: ;
-$color-text-secondary: ;
-$color-text-muted: ;
-$color-text-inverse: ;         // на тёмном фоне
-
-// Accent / Brand
-$color-primary: ;
-$color-primary-hover: ;
-$color-primary-active: ;
-$color-primary-disabled: ;
-$color-secondary: ;
-$color-secondary-hover: ;
-$color-secondary-active: ;
-$color-secondary-disabled: ;
-$color-tertiary: ;
-$color-tertiary-hover: ;
-$color-tertiary-active: ;
-$color-tertiary-disabled: ;
-
-
-// States
-$color-success: ;
-$color-error: ;
-$color-warning: ;
-$color-info: ;
-
-// UI States
-$color-focus: ;
-$color-disabled: ;
+// Дополнительные UI-цвета
+$color-focus: #FF6200;                // Оранжевый по стильгайду
+$color-disabled: #9CA3AF;
+$color-dark-bg: #111827;              // Тёмный фон (если понадобится)
