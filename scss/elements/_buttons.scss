@@ -1,3 +1,11 @@
-button {
-    
+button, .button {
+    height: $button-height;
+    border-radius: $border-radius-small;
+    font-size: $text-button-font-size;
+    line-height: $text-button-line-height;
+    font-weight: $text-button-font-weight;
+    letter-spacing: $text-button-letter-spacing;
+    transition: $transition-base;
+    cursor: pointer;
+    white-space: nowrap;
 }
