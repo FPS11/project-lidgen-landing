@@ -1,0 +1,4 @@
+// Функция перевода px в rem
+@function rem($pixels, $context: 16) {
+    @return ($pixels / $context) * 1rem;
+  }

@@ -1,3 +1,10 @@
+html {
+  // Задаем базовый размер шрифта для проекта в % 
+  // (100% обычно = 16px). Это критически важно для работы rem.
+  font-size: 100%; 
+  scroll-behavior: smooth; // Плавный скролл к якорям по умолчанию
+}
+
 body {
   font-family: $font-primary; // основной шрифт
   font-size: $text-body-font-size-desktop; // базовый размер текста
@@ -11,6 +18,3 @@ body {
   }
 }
 
-:focus-visible {
-
-}
