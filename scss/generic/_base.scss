@@ -34,7 +34,7 @@ button {
 // 1. Правило для навигации с клавиатуры (клавиша Tab)
 // Применится К ЛЮБОМУ элементу, который сейчас находится в фокусе через клавиатуру
 :focus-visible {
-  outline: 2px solid $color-primary;
+  outline: 2px solid $color-focus;
   outline-offset: 2px;
 }
 // 2. Правило для кликов мышкой
