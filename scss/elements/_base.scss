@@ -1,9 +1,19 @@
+html {
+  // Задаем базовый размер шрифта для проекта в % 
+  // (100% обычно = 16px). Это критически важно для работы rem.
+  font-size: 100%; 
+  scroll-behavior: smooth; // Плавный скролл к якорям по умолчанию
+}
+
 body {
   font-family: $font-primary; // основной шрифт
   font-size: $text-body-font-size-desktop; // базовый размер текста
   line-height: $text-body-line-height-desktop; // базовый line-height
   color: $color-text-primary; // основной цвет текста
   background-color: $color-background; // фон страницы
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
 
   @media (max-width:$breakpoint-mobile) {
     font-size: $text-body-font-size-mobile;
@@ -11,6 +21,15 @@ body {
   }
 }
 
-:focus-visible {
-
+// Базовые отступы для flow-контента
+p, ul, ol, dl, figure, table, pre {
+  margin-bottom: 1.5rem;
 }
+
+// Обнуление  маржинов последних элементов
+p:last-child,
+ul:last-child,
+ol:last-child {
+  margin-bottom: 0;
+}
+

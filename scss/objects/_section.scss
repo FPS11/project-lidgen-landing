@@ -1,6 +1,8 @@
 .o-section {
-
+    padding-top: $section-padding-vertical-desktop;
+    padding-bottom: $section-padding-vertical-desktop;
     @media (max-width:$breakpoint-mobile) {
-
+        padding-top: $section-padding-vertical-mobile;
+        padding-bottom: $section-padding-vertical-mobile;
     }
 }

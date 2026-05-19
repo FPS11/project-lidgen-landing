@@ -1,9 +1,30 @@
 form {
-
 }
+
+label {}
 
 input,
 textarea,
 select {
+    min-height: $input-min-height;
+    border-radius: $border-radius-small;
 
+    &::placeholder {
+        color: $color-text-secondary;
+    }
+
+    &:disabled {
+        background-color: $color-disabled;
+        color: $color-text-secondary;
+        cursor: not-allowed;
+    }
+}
+
+textarea {
+    resize: vertical;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+    accent-color: $color-primary;
 }

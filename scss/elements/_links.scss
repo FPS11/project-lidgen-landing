@@ -1,9 +1,11 @@
 a {
-    color: $color-primary;           // цвет ссылки
-    &:hover {
-      color: $color-primary-hover;
-    }
-    &:visited {
-      color: $color-primary-hover;
-    }
+  text-decoration: none;
+  color: $color-primary; // цвет ссылки
+  transition: $transition-base;
+  &:hover {
+    color: $color-primary-hover;
+  }
+  &:visited {
+    color: $color-primary-hover;
+  }
 }
