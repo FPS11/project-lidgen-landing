@@ -149,6 +149,7 @@ ol:last-child {
 
 button, .button {
   height: 52px;
+  padding: 8px 16px;
   border-radius: 8px;
   font-size: 1rem;
   line-height: 1.65;
@@ -157,6 +158,11 @@ button, .button {
   transition: all 0.25s ease-in-out;
   cursor: pointer;
   white-space: nowrap;
+  background-color: #FF6200;
+  color: #FFFFFF;
+}
+button:hover, .button:hover {
+  outline: 1px solid #FF6200;
 }
 
 input,
@@ -362,6 +368,13 @@ hr {
   color: #FFFFFF;
   font-size: 0.875rem;
   line-height: 1.65;
+  font-weight: 400;
+}
+@media (max-width: 768px) {
+  .header__top-bar {
+    font-size: 0.875rem;
+    line-height: 1.65;
+  }
 }
 .header__top-bar a {
   color: #FFFFFF;
@@ -399,28 +412,113 @@ hr {
 
 .header__top-bar-callback {
   height: auto;
-  padding: 0 8px;
   outline: 2px solid #FFFFFF;
+  background-color: transparent;
   font: inherit;
+  color: #FFFFFF;
 }
 .header__top-bar-callback:hover {
   color: #FF6200;
   outline: 2px solid #FF6200;
 }
 
+.header__main {
+  padding: 8px 0;
+}
+
 .header__main-inner {
   display: flex;
   flex-flow: row nowrap;
   justify-content: space-between;
+  align-items: center;
   gap: 16px;
 }
 
-.header__logo {
-  flex-basis: 20%;
+.header__logo-icon {
+  height: 48px;
+  width: 100%;
+}
+.header__logo-icon img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  -o-object-fit: contain;
+     object-fit: contain;
 }
 
-.header__nav-item {
-  display: inline;
+.header__logo-text {
+  font-size: 0.8125rem;
+  line-height: 1.65;
+  font-weight: 400;
+}
+@media (max-width: 768px) {
+  .header__logo-text {
+    font-size: 0.8125rem;
+    line-height: 1.65;
+  }
+}
+.header__logo-text {
+  color: #374151;
+}
+@media (max-width: 992px) {
+  .header__logo-text {
+    display: none;
+  }
+}
+
+.header__nav {
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: center;
+}
+
+.header__nav-list {
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+}
+
+.header__actions {
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: start;
+  gap: 8px;
+}
+
+.header__phone-content {
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+@media (max-width: 992px) {
+  .header__phone-label {
+    display: none;
+  }
+}
+
+.header__phone-number {
+  font-size: 1.125rem;
+  line-height: 1.6;
+  font-weight: 500;
+}
+@media (max-width: 768px) {
+  .header__phone-number {
+    font-size: 1.125rem;
+    line-height: 1.6;
+  }
+}
+
+.header__cta-main {
+  height: auto;
+}
+
+.header__burger {
+  display: none;
 }
 
 .no-scroll {

@@ -44,3 +44,36 @@
   left: 50%;
   transform: translate(-50%, -50%);
 }
+
+// Крупный текст
+@mixin large-text {
+  font-size: $text-large-font-size-desktop;
+  line-height: $text-large-line-height-desktop;
+  font-weight: $text-large-font-weight;
+  @media (max-width:$breakpoint-mobile) {
+    font-size: $text-large-font-size-mobile;
+    line-height: $text-large-line-height-mobile;
+  }
+}
+
+// Мелкий / второстепенный текст
+@mixin small-text {
+  font-size: $text-small-font-size-desktop;
+  line-height: $text-small-line-height-desktop;
+  font-weight: $text-small-font-weight;
+  @media (max-width:$breakpoint-mobile) {
+    font-size: $text-small-font-size-mobile;
+    line-height: $text-small-line-height-mobile;
+  }
+}
+
+// Ещё мельче текст (подписи, копирайт, meta, breadcrumbs и т.п.)
+@mixin tiny-text {
+  font-size: $text-tiny-font-size-desktop;
+  line-height: $text-tiny-line-height-desktop;
+  font-weight: $text-tiny-font-weight;
+  @media (max-width:$breakpoint-mobile) {
+    font-size: $text-tiny-font-size-mobile;
+    line-height: $text-tiny-line-height-mobile;
+  }
+}

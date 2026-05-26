@@ -13,8 +13,7 @@
 .header__top-bar {
     background-color: $color-primary;
     color: $color-text-inverse;
-    font-size: $text-small-font-size-desktop;
-    line-height: $text-small-line-height-desktop;
+    @include small-text;
     a {
         color: $color-text-inverse;
     }
@@ -48,13 +47,12 @@
 }
 .header__top-bar-email {
 }
-.header__top-bar-phone {
-}
 .header__top-bar-callback {
     height: auto;
-    padding: 0 8px;
     outline: 2px solid $color-text-inverse;
+    background-color: transparent;
     font: inherit;
+    color: $color-text-inverse;
     &:hover {
         color: $color-secondary;
         outline: 2px solid $color-secondary;
@@ -63,50 +61,83 @@
 
 // МЕЙН
 .header__main {
+    padding: 8px 0;
 }
 .header__main-inner {
     display: flex;
     flex-flow: row nowrap;
     justify-content: space-between;
+    align-items: center;
     gap: 16px;
 }
 .header__logo {
-    flex-basis: 20%;
+
 }
 .header__logo-link {
 }
 .header__logo-icon {
+    height: 48px;
+    width: 100%;
+    img {
+        max-width: 100%;
+        max-height: 100%;
+        width: auto;
+        height: auto;
+        object-fit: contain;
+    }
 }
 .header__logo-text {
-}
-.header__logo-name {
+    @include tiny-text;
+    color: $color-text-secondary;
+    @media (max-width:$breakpoint-lg) {
+        display: none;
+      }
 }
 .header__logo-slogan {
 }
 .header__nav {
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
 }
 .header__nav-list {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
 }
 .header__nav-item {
-    display: inline;
 }
 .header__nav-link {
 }
 .header__actions {
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: start;
+    gap: 8px;
 }
 .header__phone {
 }
 .header__phone-content {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    gap: 8px;
 }
 .header__phone-label {
+    @media (max-width:$breakpoint-lg) {
+        display: none;
+      }
 }
 .header__phone-number {
+    @include large-text;
 }
 .header__cta-main {
-}
-.header__cta-callback {
+    height: auto;
 }
 .header__burger {
+    display: none;
 }
 .header__burger-line {
 }

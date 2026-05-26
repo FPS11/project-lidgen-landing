@@ -1,5 +1,6 @@
 button, .button {
     height: $button-height;
+    padding: 8px 16px;
     border-radius: $border-radius-small;
     font-size: $text-button-font-size;
     line-height: $text-button-line-height;
@@ -8,4 +9,9 @@ button, .button {
     transition: $transition-base;
     cursor: pointer;
     white-space: nowrap;
+    background-color: $color-secondary;
+    color: $color-text-inverse;
+    &:hover {
+        outline: 1px solid $color-secondary;
+    }
 }
