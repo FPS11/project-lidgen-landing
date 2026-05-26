@@ -1,0 +1,112 @@
+.header {
+    position: sticky;
+    top: 0;
+    left: 0;
+    padding-top: 0;
+    width: 100%;
+    z-index: $z-index-sticky;
+    box-shadow: $shadow-medium;
+    transition: $transition-base;
+}
+
+// ТОП БАР
+.header__top-bar {
+    background-color: $color-primary;
+    color: $color-text-inverse;
+    font-size: $text-small-font-size-desktop;
+    line-height: $text-small-line-height-desktop;
+    a {
+        color: $color-text-inverse;
+    }
+    @media (max-width:$breakpoint-mobile) {
+        display: none;
+      }
+}
+.header__top-bar-inner {
+    padding: 8px 0;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-around;
+    gap: 24px;
+}
+.header__top-bar-left {
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: start;
+    align-items: center;
+    flex-shrink: 1;
+    gap: 16px;
+}
+.header__top-bar-info {
+}
+.header__top-bar-right {
+    display: flex;
+    flex-flow: row wrap;
+    align-items: center;
+    flex-shrink: 0;
+    gap: 16px;
+}
+.header__top-bar-email {
+}
+.header__top-bar-phone {
+}
+.header__top-bar-callback {
+    height: auto;
+    padding: 0 8px;
+    outline: 2px solid $color-text-inverse;
+    font: inherit;
+    &:hover {
+        color: $color-secondary;
+        outline: 2px solid $color-secondary;
+    }
+}
+
+// МЕЙН
+.header__main {
+}
+.header__main-inner {
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    gap: 16px;
+}
+.header__logo {
+    flex-basis: 20%;
+}
+.header__logo-link {
+}
+.header__logo-icon {
+}
+.header__logo-text {
+}
+.header__logo-name {
+}
+.header__logo-slogan {
+}
+.header__nav {
+}
+.header__nav-list {
+}
+.header__nav-item {
+    display: inline;
+}
+.header__nav-link {
+}
+.header__actions {
+}
+.header__phone {
+}
+.header__phone-content {
+}
+.header__phone-label {
+}
+.header__phone-number {
+}
+.header__cta-main {
+}
+.header__cta-callback {
+}
+.header__burger {
+}
+.header__burger-line {
+}

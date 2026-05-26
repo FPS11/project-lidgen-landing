@@ -8,7 +8,7 @@ h1 {
   letter-spacing: $h1-letter-spacing-desktop;
   font-weight: $h1-font-weight;
 
-  @media (max-width:$breakpoint-md) {
+  @media (max-width:$breakpoint-mobile) {
     font-size: $h1-size-mobile;
     line-height: $h1-line-height-mobile;
     letter-spacing: $h1-letter-spacing-mobile;
